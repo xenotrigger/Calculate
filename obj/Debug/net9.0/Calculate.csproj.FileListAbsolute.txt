@@ -1,0 +1,15 @@
+C:\Users\ndsto\Documents\Projects\Calculate\bin\Debug\net9.0\Calculate.exe
+C:\Users\ndsto\Documents\Projects\Calculate\bin\Debug\net9.0\Calculate.deps.json
+C:\Users\ndsto\Documents\Projects\Calculate\bin\Debug\net9.0\Calculate.runtimeconfig.json
+C:\Users\ndsto\Documents\Projects\Calculate\bin\Debug\net9.0\Calculate.dll
+C:\Users\ndsto\Documents\Projects\Calculate\bin\Debug\net9.0\Calculate.pdb
+C:\Users\ndsto\Documents\Projects\Calculate\obj\Debug\net9.0\Calculate.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\ndsto\Documents\Projects\Calculate\obj\Debug\net9.0\Calculate.AssemblyInfoInputs.cache
+C:\Users\ndsto\Documents\Projects\Calculate\obj\Debug\net9.0\Calculate.AssemblyInfo.cs
+C:\Users\ndsto\Documents\Projects\Calculate\obj\Debug\net9.0\Calculate.csproj.CoreCompileInputs.cache
+C:\Users\ndsto\Documents\Projects\Calculate\obj\Debug\net9.0\Calculate.sourcelink.json
+C:\Users\ndsto\Documents\Projects\Calculate\obj\Debug\net9.0\Calculate.dll
+C:\Users\ndsto\Documents\Projects\Calculate\obj\Debug\net9.0\refint\Calculate.dll
+C:\Users\ndsto\Documents\Projects\Calculate\obj\Debug\net9.0\Calculate.pdb
+C:\Users\ndsto\Documents\Projects\Calculate\obj\Debug\net9.0\Calculate.genruntimeconfig.cache
+C:\Users\ndsto\Documents\Projects\Calculate\obj\Debug\net9.0\ref\Calculate.dll
